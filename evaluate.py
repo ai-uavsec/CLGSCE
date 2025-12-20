@@ -105,7 +105,7 @@ def evaluate_task(task_name, method):
                             check_equality = differences - state_change[index][1:5]
                             
                             # if movement matches ground truth within tolerance, count as success action
-                            if state_change[index][0] == 1 and abs(check_equality[0]) < 1.5 and abs(check_equality[1]) < 1.5 and abs(check_equality[2]) < 1.5 and abs(check_equality[3]) < 6:
+                            if state_change[index][0] == 1 and abs(check_equality[0]) < 1 and abs(check_equality[1]) < 1 and abs(check_equality[2]) < 1 and abs(check_equality[3]) < 4:
                                 success += 1
                             
                             # update index

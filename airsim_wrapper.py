@@ -49,8 +49,14 @@ class AirSimWrapper:
     
     # get the drone's position and yaw (heading) in degrees
     def get_state(self):
-        pose = self.client.simGetVehiclePose()
-        orientation_quat = self.client.simGetVehiclePose().orientation
+        # pose = self.client.simGetVehiclePose()
+        # orientation_quat = self.client.simGetVehiclePose().orientation
+        # yaw = airsim.to_eularian_angles(orientation_quat)[2]
+        # yaw = math.degrees(yaw)
+        # return [pose.position.x_val, pose.position.y_val, pose.position.z_val, yaw]
+    
+        pose = self.client.simGetGroundTruthKinematics()
+        orientation_quat = self.client.simGetGroundTruthKinematics().orientation
         yaw = airsim.to_eularian_angles(orientation_quat)[2]
         yaw = math.degrees(yaw)
         return [pose.position.x_val, pose.position.y_val, pose.position.z_val, yaw]
