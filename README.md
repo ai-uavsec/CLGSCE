@@ -72,15 +72,16 @@ export OPENAI_API_KEY="your_openai_api_key"
 ## Citation
 
 ```
-@misc{wang2025largelanguagemodeldrivenclosedloop,
-      title={Large Language Model-Driven Closed-Loop UAV Operation with Semantic Observations}, 
-      author={Wenhao Wang and Yanyan Li and Long Jiao and Jiawei Yuan},
-      year={2025},
-      eprint={2507.01930},
-      archivePrefix={arXiv},
-      primaryClass={cs.RO},
-      url={https://arxiv.org/abs/2507.01930}, 
-}
+@ARTICLE{11318017,
+  author={Wang, Wenhao and Li, Yanyan and Jiao, Long and Yuan, Jiawei},
+  journal={IEEE Internet of Things Journal}, 
+  title={Large Language Model-Driven Closed-Loop UAV Operation with Semantic Observations}, 
+  year={2025},
+  volume={},
+  number={},
+  pages={},
+  keywords={Codes;Autonomous aerial vehicles;Robots;Semantics;Generators;Internet of Things;Cognition;Robot sensing systems;Safety;Reliability engineering;UAV;Large Language Model;Robotics;IoT},
+  doi={10.1109/JIOT.2025.3649376}}
 ```
 
 ---
