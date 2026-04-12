@@ -75,13 +75,14 @@ export OPENAI_API_KEY="your_openai_api_key"
 @ARTICLE{11318017,
   author={Wang, Wenhao and Li, Yanyan and Jiao, Long and Yuan, Jiawei},
   journal={IEEE Internet of Things Journal}, 
-  title={Large Language Model-Driven Closed-Loop UAV Operation with Semantic Observations}, 
-  year={2025},
-  volume={},
-  number={},
-  pages={},
-  keywords={Codes;Autonomous aerial vehicles;Robots;Semantics;Generators;Internet of Things;Cognition;Robot sensing systems;Safety;Reliability engineering;UAV;Large Language Model;Robotics;IoT},
+  title={Large Language Model-Driven Closed-Loop UAV Operation With Semantic Observations}, 
+  year={2026},
+  volume={13},
+  number={7},
+  pages={14465-14476},
+  keywords={Codes;Autonomous aerial vehicles;Robots;Semantics;Generators;Internet of Things;Cognition;Robot sensing systems;Safety;Reliability engineering;Internet of Things (IoT);large language model (LLM);robotics;unmanned aerial vehicle (UAV)},
   doi={10.1109/JIOT.2025.3649376}}
+
 ```
 
 ---
